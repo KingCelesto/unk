@@ -12,13 +12,15 @@ function App() {
   const title = "yo";
   const it = "Danisoft";
   return (
-    <BrowserRouter>  
+    <BrowserRouter>
+    <div class="pattern"></div>
+    <main className="">  
       <Nav />
-
       <Hero />
       {/* <Greetings title={title} it={it}/> */}
       <Mai />
       <Footer />
+      </main>
     </BrowserRouter>
   )
 }

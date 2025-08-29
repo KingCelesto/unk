@@ -1,7 +1,7 @@
 function Nav(){
     return(
         <>
-        <nav className="bg-white py-4">
+        <nav className="fixed py-4 bg-transparent backdrop-blur-sm w-full z-50">
             <div className="flex item-center justify-between px-50">
                 <a href="./src/components/App.jsx" className="max-h-15 max-w-20 border-contain"><img src="src\assets\logo.png" alt=""/></a>
                 <div className="flex gap-13">
